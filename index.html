@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIfTI Exam Viewer</title>
+  <link rel="stylesheet" href="./web/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>NIfTI Exam Viewer</h1>
+    <p>Static GitHub Pages app powered by NiiVue</p>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="panel">
+        <h2>Selection</h2>
+        <label for="examSelect">Exam</label>
+        <select id="examSelect"></select>
+
+        <label for="sequenceSelect">Sequence</label>
+        <select id="sequenceSelect"></select>
+
+        <dl class="current">
+          <dt>Loaded exam</dt>
+          <dd id="loadedExam">-</dd>
+          <dt>Loaded sequence</dt>
+          <dd id="loadedSequence">-</dd>
+        </dl>
+      </section>
+
+      <section class="panel">
+        <h2>BIDS Sidecar</h2>
+        <div id="sidecarTable" class="meta-table"></div>
+      </section>
+    </aside>
+
+    <section class="viewer-panel">
+      <canvas id="glCanvas"></canvas>
+      <pre id="sidecarRaw" class="raw-json"></pre>
+    </section>
+  </main>
+
+  <script type="module" src="./web/app.js"></script>
+</body>
+</html>

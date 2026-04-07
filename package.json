@@ -1,0 +1,12 @@
+{
+  "name": "beury-nifti-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "serve": "node ./scripts/start-local-server.mjs",
+    "serve:node": "node ./scripts/static-server.mjs",
+    "serve:bun": "bun ./scripts/static-server.mjs",
+    "deploy": "powershell -ExecutionPolicy Bypass -File ./scripts/deploy.ps1"
+  }
+}
